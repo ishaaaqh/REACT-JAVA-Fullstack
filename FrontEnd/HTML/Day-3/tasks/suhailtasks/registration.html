@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal details</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname"
+                   name="fullname" autocomplete="name">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"
+                   autocomplete="bday" max="2026-12-31">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   name="email" autocomplete="email">
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone"
+                   name="phone" autocomplete="tel">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Course</legend>
+
+            <label for="course">Select Course:</label>
+
+            <select id="course" name="course">
+                <option value="">Select Course</option>
+
+                <optgroup label="Frontend">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="react">React.js</option>
+                </optgroup>
+
+                <optgroup label="Backend">
+                    <option value="java">Java</option>
+                    <option value="node">Node.js</option>
+                </optgroup>
+            </select>
+
+            <p>Batch:</p>
+
+            <input type="radio" id="morning"
+                   name="batch" value="morning">
+            <label for="morning">Morning</label>
+
+            <input type="radio" id="afternoon"
+                   name="batch" value="afternoon">
+            <label for="afternoon">Afternoon</label>
+
+            <input type="radio" id="evening"
+                   name="batch" value="evening">
+            <label for="evening">Evening</label>
+
+            <p>Languages Known:</p>
+
+            <input type="checkbox" id="english"
+                   name="languages" value="english">
+            <label for="english">English</label>
+
+            <input type="checkbox" id="hindi"
+                   name="languages" value="hindi">
+            <label for="hindi">Hindi</label>
+
+            <input type="checkbox" id="telugu"
+                   name="languages" value="telugu">
+            <label for="telugu">Telugu</label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Documents</legend>
+
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo"
+                   name="photo" accept="image/*">
+
+            <br><br>
+
+            <input type="checkbox" id="rules"
+                   name="rules" value="accepted" required>
+            <label for="rules">I accept the rules</label>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</body>
+</html>

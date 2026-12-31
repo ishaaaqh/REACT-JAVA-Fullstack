@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Quiz</title>
+</head>
+<body>
+
+    <h1>HTML Quiz - Days 1 and 2</h1>
+
+    <form method="get">
+
+        <fieldset>
+            <legend>1. What does HTML stand for?</legend>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Hyper Text Markup Language
+            </label>
+            <br>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                High Text Markup Language
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>2. Which tag creates a paragraph?</legend>
+
+            <label>
+                <input type="radio" name="q2" value="p">
+                &lt;p&gt;
+            </label>
+            <br>
+
+            <label>
+                <input type="radio" name="q2" value="h1">
+                &lt;h1&gt;
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>3. Which tag creates a hyperlink?</legend>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                &lt;a&gt;
+            </label>
+            <br>
+
+            <label>
+                <input type="radio" name="q3" value="img">
+                &lt;img&gt;
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>4. Which are valid HTML list tags?</legend>
+
+            <label>
+                <input type="checkbox" name="q4" value="ul">
+                &lt;ul&gt;
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" name="q4" value="ol">
+                &lt;ol&gt;
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" name="q4" value="li">
+                &lt;li&gt;
+            </label>
+            <br>
+
+            <label>
+                <input type="checkbox" name="q4" value="list">
+                &lt;list&gt;
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>5. Which attribute specifies an image URL?</legend>
+
+            <label for="q5">Choose your answer:</label>
+
+            <input type="text" id="q5" name="q5"
+                   list="attributes">
+
+            <datalist id="attributes">
+                <option value="src"></option>
+                <option value="href"></option>
+                <option value="alt"></option>
+                <option value="id"></option>
+            </datalist>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>6. How confident are you?</legend>
+
+            <label for="confidence">Confidence level:</label>
+
+            0
+            <input type="range" id="confidence"
+                   name="confidence" min="0"
+                   max="10" value="5">
+            10
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Quiz</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <br>
+
+    <details>
+        <summary>View Answers</summary>
+
+        <ol>
+            <li>Hyper Text Markup Language</li>
+            <li>&lt;p&gt;</li>
+            <li>&lt;a&gt;</li>
+            <li>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</li>
+            <li>src</li>
+            <li>Personal confidence level</li>
+        </ol>
+    </details>
+
+</body>
+</html>
